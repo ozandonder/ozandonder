@@ -1,5 +1,5 @@
 # Ozan Dönder
-## Software Developer In Test
+## Senior SDET | Test Automation Architect | AI & Test Data Tooling
 
 [![Mail](https://img.shields.io/badge/Mail-blue?style=flat&logo=microsoftoutlook&link=mail
 )](mailto:ozandonder93@gmail.com) [![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ozan-donder)
